@@ -1,0 +1,16 @@
+# Bash/editor temporary files
+*.swp
+*.swo
+*~
+*.bak
+*.tgz
+
+
+# Logs and temporary output
+*.log
+*.tmp
+*.txt
+
+# OS files
+# .DS_Store
+# Thumbs.db
