@@ -80,4 +80,6 @@ El script termina con código de error y no crea ningún archivo.
 - Bash y `tar`
 - Permiso de ejecución: `chmod +x respaldo.sh`
 - Permiso de ejecución: `chmod +x resp.sh`
-```
+
+
+[^1]: README created by Miriam Zamora Morales
